@@ -1,0 +1,5 @@
+ns3_tag=ns-3.44
+ns3_commit=43dce67
+compiler=g++ (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0
+os=Ubuntu 22.04.5 LTS
+cpus=8 runs=30 samples=3334 jobs=8 only=all date=2026-12-15T12:19:41+08:00
