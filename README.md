@@ -34,7 +34,8 @@
 3. Department: ECE
 4. Student status: NTUST Student
 5. Path: [MWN_Lucy](https://github.com/yuru1231/MWN-2026-M11502215-Lucy.git)
-6. Topic: Impact of Traffic Demand on LEO NTN Performance Using SNS-3
+6. Topic: Effect of beam-to-RO mapping patterns on 5G beam-based random access (A4 baseline: Lin & Cheng, IEEE IoT-J 2023; Final: under LEO NTN feedback delay)
+   - A1 initial topic: Impact of Traffic Demand on LEO NTN Performance Using SNS-3 (revised in [A3](A3-literature-review/revised-proposal.md))
 
 
 ## 2. Assignments
@@ -96,8 +97,8 @@ have an LLM review it, and commit the feedback.
 
 - [Assignment Information](https://github.com/bmw-ece-ntust/multimedia-wireless-network?tab=readme-ov-file#final-project--your-modification)
 - Submissions:
-  - [ ] [Final Report](final-project/report.md) — problem, related work, system model, ns-3 setup, baseline, your modification, results, limitations
-  - [ ] [Flowchart + source code](final-project/src/) for the modification
-  - [ ] [Results vs. baseline](final-project/results/)
-  - [ ] [Rehearsal Presentation](final-project/rehearsal-feedback.md)
+  - [x] [Final Report](final-project/report.md) — problem, related work, system model, ns-3 setup, baseline, your modification, results, limitations
+  - [x] [Flowchart + source code](final-project/src/) for the modification (flowchart in report §4)
+  - [x] [Results vs. baseline](final-project/results/)
+  - [x] [Rehearsal Presentation](final-project/rehearsal-feedback.md) — Speaker Coach report (10:48, 121 wpm), analysis and LLM review · [Rehearsal recording](https://teams.microsoft.com/l/meetingrecap?driveId=b%21g8bFQQ52AEmv6SqV0Wdbrw9geZzO7StIiDIXTtNQ9wY7Ll6lIFQ4T6qNBaSZJLT4&driveItemId=01EKXZGC63KMB2U6F5HRFIQ35ABIKYXIMO&sitePath=https%3A%2F%2Fmailntustedutw-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fm11502215_ms_ntust_edu_tw%2FIQDbUwOqeL08SohvoAoVi6GOAeWkilluj6BY2ADLioCuzX8&fileUrl=https%3A%2F%2Fmailntustedutw-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fm11502215_ms_ntust_edu_tw%2FIQDbUwOqeL08SohvoAoVi6GOAeWkilluj6BY2ADLioCuzX8&threadId=19%3Ameeting_ZGUzOGVmOGYtMjlkNi00MDU1LWIxYzktZTJkYmRmMTIxNjU4%40thread.v2&organizerId=965583dd-abb0-4e35-8021-25f6fe39fc9a&tenantId=498ea0bc-cc9c-4a4b-bb98-6315bd49503d&callId=624e0f53-dd52-4566-8a9a-ee2935d1a291&threadType=Meeting&meetingType=MeetNow&subType=RecapSharingLink_RecapChiclet&recapType=RecordingAndTranscript)
   - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
